@@ -1,8 +1,8 @@
 {
  "meta": {
   "source": "t.me/cyfasttrack",
-  "as_of": "2026-11-28",
-  "messages": 16718,
+  "as_of": "2026-11-30",
+  "messages": 16790,
   "records": 243,
   "by_confidence": {
    "high": 86,
@@ -242,7 +242,7 @@
   "headline": {
    "days_to_interview": {
     "now_days": 338,
-    "now_n": 30,
+    "now_n": 31,
     "window_days": 90,
     "then_days": 150,
     "then_n": 8,
