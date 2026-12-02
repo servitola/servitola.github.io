@@ -1,23 +1,23 @@
 {
  "meta": {
   "source": "t.me/cyfasttrack",
-  "as_of": "2026-11-30",
-  "messages": 16790,
-  "records": 243,
+  "as_of": "2026-12-01",
+  "messages": 16910,
+  "records": 250,
   "by_confidence": {
-   "high": 86,
+   "high": 87,
    "medium": 25,
-   "low": 132
+   "low": 138
   },
   "method": "dates extracted from self-reported chat messages by an LLM pass over regex-selected candidates, deduplicated per author; names are first names only"
  },
  "stats": {
   "days_to_interview": {
-   "n": 94,
+   "n": 95,
    "median": 280,
    "q1_q3": [
-    230,
-    334
+    231,
+    335
    ]
   },
   "days_to_approval": {
@@ -66,8 +66,8 @@
     },
     {
      "month": "2025-12",
-     "n": 13,
-     "median": 339
+     "n": 14,
+     "median": 340
     },
     {
      "month": "2026-01",
@@ -187,8 +187,8 @@
     },
     {
      "month": "2026-12",
-     "n": 5,
-     "median": 326
+     "n": 6,
+     "median": 328
     }
    ],
    "approval": [
@@ -242,10 +242,10 @@
   "headline": {
    "days_to_interview": {
     "now_days": 338,
-    "now_n": 31,
+    "now_n": 32,
     "window_days": 90,
-    "then_days": 150,
-    "then_n": 8,
+    "then_days": 153,
+    "then_n": 9,
     "then_back_months": 9
    },
    "days_to_approval": {
@@ -4517,23 +4517,26 @@
    "district": null,
    "submitted": "2025-12-10",
    "invited": null,
-   "interview": null,
+   "interview": "2026-12-01",
    "approved": null,
    "letter_received": null,
    "certificate": null,
    "passport": null,
    "approx": [],
-   "days_to_interview": null,
+   "days_to_interview": 356,
    "days_to_approval": null,
-   "waiting_as_of": "2026-11-09",
-   "confidence": "low",
+   "waiting_as_of": null,
+   "confidence": "high",
    "flags": [],
    "reported": [
     "2026-10-22",
-    "2026-11-09"
+    "2026-11-09",
+    "2026-12-01"
    ],
-   "counted": [],
-   "id": "pd16621"
+   "counted": [
+    "days_to_interview"
+   ],
+   "id": "pa9bdbb"
   },
   {
    "who": "self",
@@ -4608,6 +4611,31 @@
    ],
    "counted": [],
    "id": "p790566"
+  },
+  {
+   "who": "other",
+   "track": "unknown",
+   "district": null,
+   "submitted": "2025-12-15",
+   "invited": null,
+   "interview": null,
+   "approved": null,
+   "letter_received": null,
+   "certificate": null,
+   "passport": null,
+   "approx": [
+    "submitted"
+   ],
+   "days_to_interview": null,
+   "days_to_approval": null,
+   "waiting_as_of": "2026-12-01",
+   "confidence": "low",
+   "flags": [],
+   "reported": [
+    "2026-12-01"
+   ],
+   "counted": [],
+   "id": "pe7c9eb"
   },
   {
    "who": "self",
@@ -4969,6 +4997,75 @@
   },
   {
    "who": "self",
+   "track": "unknown",
+   "district": null,
+   "submitted": "2026-02-03",
+   "invited": null,
+   "interview": null,
+   "approved": null,
+   "letter_received": null,
+   "certificate": null,
+   "passport": null,
+   "approx": [],
+   "days_to_interview": null,
+   "days_to_approval": null,
+   "waiting_as_of": "2026-12-01",
+   "confidence": "low",
+   "flags": [],
+   "reported": [
+    "2026-12-01"
+   ],
+   "counted": [],
+   "id": "p34f759"
+  },
+  {
+   "who": "self",
+   "track": "unknown",
+   "district": null,
+   "submitted": "2026-02-06",
+   "invited": null,
+   "interview": null,
+   "approved": null,
+   "letter_received": null,
+   "certificate": null,
+   "passport": null,
+   "approx": [],
+   "days_to_interview": null,
+   "days_to_approval": null,
+   "waiting_as_of": "2026-12-01",
+   "confidence": "low",
+   "flags": [],
+   "reported": [
+    "2026-12-01"
+   ],
+   "counted": [],
+   "id": "p50e5a0"
+  },
+  {
+   "who": "self",
+   "track": "unknown",
+   "district": null,
+   "submitted": "2026-02-12",
+   "invited": null,
+   "interview": null,
+   "approved": null,
+   "letter_received": null,
+   "certificate": null,
+   "passport": null,
+   "approx": [],
+   "days_to_interview": null,
+   "days_to_approval": null,
+   "waiting_as_of": "2026-12-01",
+   "confidence": "low",
+   "flags": [],
+   "reported": [
+    "2026-12-01"
+   ],
+   "counted": [],
+   "id": "p802f05"
+  },
+  {
+   "who": "self",
    "track": "fast",
    "district": null,
    "submitted": "2026-02-12",
@@ -5017,6 +5114,31 @@
    "id": "p59fdf1"
   },
   {
+   "who": "other",
+   "track": "unknown",
+   "district": null,
+   "submitted": "2026-02-15",
+   "invited": null,
+   "interview": null,
+   "approved": null,
+   "letter_received": null,
+   "certificate": null,
+   "passport": null,
+   "approx": [
+    "submitted"
+   ],
+   "days_to_interview": null,
+   "days_to_approval": null,
+   "waiting_as_of": "2026-12-01",
+   "confidence": "low",
+   "flags": [],
+   "reported": [
+    "2026-12-01"
+   ],
+   "counted": [],
+   "id": "p816d16"
+  },
+  {
    "who": "self",
    "track": "unknown",
    "district": null,
@@ -5044,6 +5166,29 @@
   {
    "who": "self",
    "track": "unknown",
+   "district": null,
+   "submitted": "2026-02-18",
+   "invited": null,
+   "interview": null,
+   "approved": null,
+   "letter_received": null,
+   "certificate": null,
+   "passport": null,
+   "approx": [],
+   "days_to_interview": null,
+   "days_to_approval": null,
+   "waiting_as_of": "2026-12-01",
+   "confidence": "low",
+   "flags": [],
+   "reported": [
+    "2026-12-01"
+   ],
+   "counted": [],
+   "id": "p167d8d"
+  },
+  {
+   "who": "self",
+   "track": "unknown",
    "district": "Nicosia",
    "submitted": "2026-03-15",
    "invited": null,
@@ -5057,11 +5202,12 @@
    ],
    "days_to_interview": null,
    "days_to_approval": null,
-   "waiting_as_of": "2026-09-14",
+   "waiting_as_of": "2026-12-01",
    "confidence": "low",
    "flags": [],
    "reported": [
-    "2026-09-14"
+    "2026-09-14",
+    "2026-12-01"
    ],
    "counted": [],
    "id": "p312e06"
@@ -5497,6 +5643,31 @@
    ],
    "counted": [],
    "id": "pf73d7a"
+  },
+  {
+   "who": "self",
+   "track": "unknown",
+   "district": null,
+   "submitted": "2026-09-15",
+   "invited": null,
+   "interview": null,
+   "approved": null,
+   "letter_received": null,
+   "certificate": null,
+   "passport": null,
+   "approx": [
+    "submitted"
+   ],
+   "days_to_interview": null,
+   "days_to_approval": null,
+   "waiting_as_of": "2026-12-01",
+   "confidence": "low",
+   "flags": [],
+   "reported": [
+    "2026-12-01"
+   ],
+   "counted": [],
+   "id": "p2a1292"
   },
   {
    "who": "other",
