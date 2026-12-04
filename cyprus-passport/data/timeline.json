@@ -2,22 +2,22 @@
  "meta": {
   "source": "t.me/cyfasttrack",
   "as_of": "2026-12-03",
-  "messages": 16968,
-  "records": 250,
+  "messages": 17060,
+  "records": 252,
   "by_confidence": {
-   "high": 87,
-   "medium": 25,
+   "high": 88,
+   "medium": 26,
    "low": 138
   },
   "method": "dates extracted from self-reported chat messages by an LLM pass over regex-selected candidates, deduplicated per author; names are first names only"
  },
  "stats": {
   "days_to_interview": {
-   "n": 95,
-   "median": 280,
+   "n": 97,
+   "median": 282,
    "q1_q3": [
-    231,
-    335
+    234,
+    334
    ]
   },
   "days_to_approval": {
@@ -71,8 +71,8 @@
     },
     {
      "month": "2026-01",
-     "n": 5,
-     "median": 326
+     "n": 7,
+     "median": 324
     }
    ],
    "approval": [
@@ -187,8 +187,8 @@
     },
     {
      "month": "2026-12",
-     "n": 6,
-     "median": 328
+     "n": 8,
+     "median": 326
     }
    ],
    "approval": [
@@ -242,7 +242,7 @@
   "headline": {
    "days_to_interview": {
     "now_days": 338,
-    "now_n": 32,
+    "now_n": 34,
     "window_days": 90,
     "then_days": 153,
     "then_n": 9,
@@ -4814,6 +4814,31 @@
    "id": "p9c650b"
   },
   {
+   "who": "other",
+   "track": "unknown",
+   "district": null,
+   "submitted": "2026-01-12",
+   "invited": null,
+   "interview": "2026-12-02",
+   "approved": null,
+   "letter_received": null,
+   "certificate": null,
+   "passport": null,
+   "approx": [],
+   "days_to_interview": 324,
+   "days_to_approval": null,
+   "waiting_as_of": null,
+   "confidence": "medium",
+   "flags": [],
+   "reported": [
+    "2026-12-03"
+   ],
+   "counted": [
+    "days_to_interview"
+   ],
+   "id": "pd950f8"
+  },
+  {
    "who": "self",
    "track": "fast",
    "district": null,
@@ -4913,6 +4938,31 @@
     "days_to_interview"
    ],
    "id": "pe5a140"
+  },
+  {
+   "who": "self",
+   "track": "unknown",
+   "district": null,
+   "submitted": "2026-01-16",
+   "invited": null,
+   "interview": "2026-12-03",
+   "approved": null,
+   "letter_received": null,
+   "certificate": null,
+   "passport": null,
+   "approx": [],
+   "days_to_interview": 321,
+   "days_to_approval": null,
+   "waiting_as_of": null,
+   "confidence": "high",
+   "flags": [],
+   "reported": [
+    "2026-12-03"
+   ],
+   "counted": [
+    "days_to_interview"
+   ],
+   "id": "pf9c0ba"
   },
   {
    "who": "self",
