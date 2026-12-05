@@ -1,13 +1,13 @@
 {
  "meta": {
   "source": "t.me/cyfasttrack",
-  "as_of": "2026-12-03",
-  "messages": 17060,
-  "records": 252,
+  "as_of": "2026-12-04",
+  "messages": 17202,
+  "records": 253,
   "by_confidence": {
    "high": 88,
    "medium": 26,
-   "low": 138
+   "low": 139
   },
   "method": "dates extracted from self-reported chat messages by an LLM pass over regex-selected candidates, deduplicated per author; names are first names only"
  },
@@ -4514,7 +4514,7 @@
   {
    "who": "self",
    "track": "fast",
-   "district": null,
+   "district": "Nicosia",
    "submitted": "2025-12-10",
    "invited": null,
    "interview": "2026-12-01",
@@ -4864,6 +4864,32 @@
    "id": "pada150"
   },
   {
+   "who": "self",
+   "track": "unknown",
+   "district": "Limassol",
+   "submitted": "2026-01-15",
+   "invited": null,
+   "interview": "2026-12-04",
+   "approved": null,
+   "letter_received": null,
+   "certificate": null,
+   "passport": null,
+   "approx": [],
+   "days_to_interview": 323,
+   "days_to_approval": null,
+   "waiting_as_of": null,
+   "confidence": "high",
+   "flags": [],
+   "reported": [
+    "2026-12-03",
+    "2026-12-04"
+   ],
+   "counted": [
+    "days_to_interview"
+   ],
+   "id": "pbbbc78"
+  },
+  {
    "who": "other",
    "track": "fast",
    "district": null,
@@ -4938,31 +4964,6 @@
     "days_to_interview"
    ],
    "id": "pe5a140"
-  },
-  {
-   "who": "self",
-   "track": "unknown",
-   "district": null,
-   "submitted": "2026-01-16",
-   "invited": null,
-   "interview": "2026-12-03",
-   "approved": null,
-   "letter_received": null,
-   "certificate": null,
-   "passport": null,
-   "approx": [],
-   "days_to_interview": 321,
-   "days_to_approval": null,
-   "waiting_as_of": null,
-   "confidence": "high",
-   "flags": [],
-   "reported": [
-    "2026-12-03"
-   ],
-   "counted": [
-    "days_to_interview"
-   ],
-   "id": "pf9c0ba"
   },
   {
    "who": "self",
@@ -5622,6 +5623,31 @@
    ],
    "counted": [],
    "id": "p8c9744"
+  },
+  {
+   "who": "self",
+   "track": "unknown",
+   "district": null,
+   "submitted": "2026-07-15",
+   "invited": null,
+   "interview": null,
+   "approved": null,
+   "letter_received": null,
+   "certificate": null,
+   "passport": null,
+   "approx": [
+    "submitted"
+   ],
+   "days_to_interview": null,
+   "days_to_approval": null,
+   "waiting_as_of": "2026-12-04",
+   "confidence": "low",
+   "flags": [],
+   "reported": [
+    "2026-12-04"
+   ],
+   "counted": [],
+   "id": "pbc411d"
   },
   {
    "who": "self",
