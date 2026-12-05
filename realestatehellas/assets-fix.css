@@ -80,3 +80,4 @@ html[lang^=el] h3,html[lang^=el] h2.sppb-addon-title{font-family:'Muli',Arial,sa
 .spproperty-search-basic{align-items:center}
 .spproperty-search-basic .col.pstatus-wrapper{margin-bottom:12px!important}
 .spproperty-search-basic .col>div{margin-top:0!important}
+.spproperty-search-basic .col.cat-wrap{padding-top:0!important;padding-bottom:0!important}
