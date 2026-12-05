@@ -145,50 +145,7 @@ var renderProperty = function () {
     getPropertyWithinViewportByAjax(properties, localStorage.getItem('gridView'));
 }
 
-var getPropertyWithinViewportByAjax = function (properties, gView = 'true') {
-    jQuery.ajax({
-        type: 'post',
-        url: host + '&task=properties.getSelectedProperties',
-        dataType: 'json',
-        data: {
-            'properties': properties,
-            'gridView': gView,
-            'columns': columns
-        },
-        beforeSend: function () {
-            jQuery('#sp-property-properties-map').empty();
-            jQuery('.map-content-loader').show();
-
-        },
-        success: function (response) {
-            ajaxSuccess = true;
-            _data = response;
-        },
-        complete: function () {
-            if (ajaxSuccess && _data != null) {
-                jQuery('.map-content-loader').hide();
-                jQuery('#sp-property-properties-map').append(_data);
-                jQuery('.spproperty-gallery').owlCarousel({
-                    items: 1,
-                    dotsEach: 1,
-                    nav: true,
-                    navText: [
-                        '<i class="fa fa-angle-left"></i>',
-                        '<i class="fa fa-angle-right"></i>'
-                    ],
-                    loop: true
-                });
-                ajaxSuccess = false;
-                _data = null;
-            }
-            _data = null;
-
-        },
-        error: function (err) {
-            console.error(err);
-        }
-    });
-}
+var getPropertyWithinViewportByAjax = function (properties, gView = 'true') { window.spRenderCards(properties, gView); }
 
 var addMarkers = function (markers) {
     if (mapType == 'google') {

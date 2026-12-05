@@ -1,5 +1,5 @@
 (function () {
-  var KEY = 'WEB3FORMS_ACCESS_KEY';
+  var TO = 'info@realestatehellas.com';
   var MSG = {
     en: ['Sending…', 'Thank you! Your message has been sent.', 'Could not send. Please email us directly.'],
     el: ['Αποστολή…', 'Ευχαριστούμε! Το μήνυμά σας εστάλη.', 'Η αποστολή απέτυχε. Στείλτε μας email.'],
@@ -23,16 +23,16 @@
       status.textContent = text;
       status.style.color = ok ? '#2e7d32' : '#c62828';
     };
-    var data = { access_key: KEY, from_name: 'realestatehellas.com', page: location.href };
+    var data = { _subject: 'realestatehellas.com: ' + form.elements.subject.value, page: location.href };
     ['name', 'email', 'subject', 'message'].forEach(function (n) { data[n] = form.elements[n].value; });
     show(t[0], true);
     btn.disabled = true;
-    fetch('https://api.web3forms.com/submit', {
+    fetch('https://formsubmit.co/ajax/' + TO, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify(data)
     }).then(function (r) { return r.json(); }).then(function (j) {
-      if (j.success) { form.reset(); show(t[1], true); } else { show(t[2], false); }
+      if (j.success === true || j.success === 'true') { form.reset(); show(t[1], true); } else { show(t[2], false); }
     }).catch(function () { show(t[2], false); }).finally(function () { btn.disabled = false; });
   }, true);
 })();
