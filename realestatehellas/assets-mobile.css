@@ -1,0 +1,44 @@
+@media (max-width:991.98px){
+  html,body{overflow-x:hidden}
+  #sp-header .row{flex-wrap:nowrap;align-items:center;margin-left:0;margin-right:0}
+  #sp-header{min-height:70px;height:auto}
+  #sp-logo{flex:0 0 38%;max-width:38%;padding-left:12px}
+  #sp-logo img{max-height:56px;width:auto}
+  #sp-menu{flex:0 0 auto;max-width:none;width:auto;padding:0 6px}
+  #sp-menu-right{flex:1 1 auto;max-width:none;padding:0 12px 0 0}
+  #sp-menu-right .sp-column{justify-content:flex-end}
+  .offcanvas-toggler-right{min-width:44px;min-height:44px;align-items:center;justify-content:center}
+  .mod-languages .pretext{display:none}
+  .mod-languages ul.lang-inline{display:grid;grid-template-columns:repeat(3,36px);justify-content:end;gap:0;margin:0;padding:0}
+  .mod-languages ul.lang-inline li{margin:0}
+  .mod-languages ul.lang-inline li a{display:flex;align-items:center;justify-content:center;min-width:36px;min-height:32px}
+  .mod-languages ul.lang-inline li img{width:24px;height:auto}
+}
+@media (max-width:991.98px){
+  .offcanvas-menu .menu>li>a,.offcanvas-menu .menu>li>span{padding-top:8px;padding-bottom:8px}
+  .offcanvas-menu .menu>li>a{min-height:44px;display:flex;align-items:center}
+  .offcanvas-menu .close-offcanvas{padding:10px;box-sizing:content-box}
+}
+@media (max-width:991.98px){
+  .sp-page-title .sp-page-title-heading{font-size:min(20vw,80px);margin-top:0}
+  .sp-page-title{overflow:hidden;padding-top:36px;padding-bottom:36px}
+  .sppb-addon-title{max-width:100%}
+  .sppb-addon-title[class*=title]{overflow-wrap:anywhere}
+  .sp-property-search .spproperty-search-basic>.col{flex:0 0 100%;max-width:100%;padding-bottom:12px}
+  .sp-property-search .spproperty-search-basic :is(.pstatus,.location,.category,.sp-select){width:100%!important;max-width:100%!important}
+  .sp-property-search .property-search-button .sppb-btn{width:100%;min-height:44px}
+  .sp-property-search .advance-search-btn{display:inline-flex;align-items:center;min-height:44px}
+  .spproperty-agent-info,.sppb-addon-agent,.spproperty-agent-desc{overflow-wrap:anywhere}
+  .leaflet-container{max-width:100%}
+  .sppb-btn,.btn,button,input[type=submit]{min-height:40px}
+  .owl-carousel .owl-nav button,.owl-carousel .owl-dots button{min-width:32px;min-height:32px}
+  #sp-footer .row>*,#sp-bottom .row>*{padding-left:15px;padding-right:15px}
+  #sp-bottom a,#sp-footer a,.sppb-addon-module .sp-module a{display:inline-flex;align-items:center;min-height:40px}
+  #sp-bottom2 .sp-column,#sp-bottom3 .sp-column{padding-left:15px}
+  #sp-bottom a img{height:auto}
+  .sp-property-agents a,#sp-property-agents a,[id^=sp-property-agents] a{display:inline-flex;align-items:center;min-height:40px}
+  .info-block-title,.badge,.property-status,.property-featured,.property-address,.loc-info,.marker-text,.spproperty-price-range,.spproperty-size-range,.bathroom,.area-size,.sppb-btn,.sp-page-title-sub-heading,.entry-header time,.article-info span{font-size:13px!important}
+  .leaflet-control-attribution,.leaflet-control-attribution a,.badge,.sppb-btn{font-size:13px!important}
+  .badge,.property-status,.property-featured{font-size:13px}
+  body.site .sppb-section .sppb-row-container{max-width:100%}
+}

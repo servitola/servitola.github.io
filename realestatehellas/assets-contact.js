@@ -12,19 +12,19 @@
   var t = MSG[lang] || MSG.en;
   document.addEventListener('submit', function (e) {
     var form = e.target;
-    if (!form.classList || !form.classList.contains('sppb-ajaxt-contact-form')) return;
+    if (!form.classList || !(form.classList.contains('sppb-ajaxt-contact-form') || form.classList.contains('spproperty-agent-form'))) return;
     e.preventDefault();
     e.stopImmediatePropagation();
-    var status = form.parentNode.querySelector('.sppb-ajax-contact-status');
-    var btn = form.querySelector('button[type=submit]');
+    var status = form.parentNode.querySelector('.sppb-ajax-contact-status, .spproperty-cont-status');
+    var btn = form.querySelector('button[type=submit], button');
     var show = function (text, ok) {
       if (!status) return;
       status.style.display = 'block';
       status.textContent = text;
       status.style.color = ok ? '#2e7d32' : '#c62828';
     };
-    var data = { _subject: 'realestatehellas.com: ' + form.elements.subject.value, page: location.href };
-    ['name', 'email', 'subject', 'message'].forEach(function (n) { data[n] = form.elements[n].value; });
+    var data = { _subject: 'realestatehellas.com: ' + (form.elements.subject ? form.elements.subject.value : ''), page: location.href };
+    ['name', 'email', 'phone', 'subject', 'message'].forEach(function (n) { if (form.elements[n]) data[n] = form.elements[n].value; });
     show(t[0], true);
     btn.disabled = true;
     fetch('https://formsubmit.co/ajax/' + TO, {
