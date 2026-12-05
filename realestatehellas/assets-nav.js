@@ -11,6 +11,23 @@ function q(){busy||(busy=requestAnimationFrame(f))}
 addEventListener('scroll',q,{passive:true});addEventListener('resize',q);f();
 t&&t.addEventListener('click',function(){w.scrollTo({top:0,behavior:rm.matches?'auto':'smooth'})});
 
+var o=d.querySelector('.offcanvas-init'),tg=d.getElementById('offcanvas-toggler'),was=0;
+function oc(){return o&&o.classList.contains('offcanvas-active')}
+if(o){
+ new MutationObserver(function(){
+  var on=oc();d.documentElement.classList.toggle('nav-lock',on);
+  tg&&tg.setAttribute('aria-expanded',on?'true':'false');
+  if(on){var x=d.querySelector('.close-offcanvas');x&&x.focus({preventScroll:true})}
+  else if(was&&tg)tg.focus({preventScroll:true});
+  was=on;
+ }).observe(o,{attributes:true,attributeFilter:['class']});
+ d.addEventListener('keydown',function(e){if(e.key==='Escape'&&oc())o.classList.remove('offcanvas-active')});
+ d.addEventListener('click',function(e){
+  var l=e.target.closest&&e.target.closest('.offcanvas-menu a[href]');
+  if(l&&oc()&&!e.target.closest('.menu-toggler')&&l.getAttribute('href')!=='#')o.classList.remove('offcanvas-active');
+ });
+}
+
 var c=navigator.connection,seen={},tm;
 if(c&&(c.saveData||/2g/.test(c.effectiveType)))return;
 function pf(e){

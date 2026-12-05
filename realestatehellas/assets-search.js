@@ -1,9 +1,11 @@
 (function () {
   var script = document.currentScript;
   var ROOT = script.src.replace(/assets-search\.js.*$/, '');
-  var key = (document.documentElement.lang || 'en').slice(0, 2) === 'el' ? 'el' : 'en';
-  var MAP_PAGE = { en: 'sale/map-list.html', el: 'el/enoikiasi/xartis.html' }[key];
-  var props = (window.SP_PROPS || []).filter(function (p) { return p.lang === key; });
+  var every = window.SP_PROPS || [];
+  var lang = (document.documentElement.lang || 'en').slice(0, 2);
+  var key = every.some(function (p) { return p.lang === lang; }) ? lang : 'en';
+  var MAP_PAGE = { en: 'sale/map-list.html', el: 'el/enoikiasi/xartis.html' }[key] || key + '/sale/map-list.html';
+  var props = every.filter(function (p) { return p.lang === key; });
   var FIELDS = ['pstatus', 'city', 'catid', 'beds', 'min_price', 'max_price', 'minsize', 'maxsize'];
 
   function read(form) {

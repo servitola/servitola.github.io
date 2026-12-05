@@ -1,0 +1,170 @@
+{
+ "de": {
+  "contact.html": {
+   "title": "Kontakt | Real Estate Hellas",
+   "description": "Kontaktieren Sie Real Estate Hellas in Athen: Schreiben Sie uns für Besichtigungen, Beratung zu Kauf oder Miete von Immobilien in Griechenland."
+  },
+  "agents.html": {
+   "title": "Unsere Makler | Real Estate Hellas",
+   "description": "Lernen Sie die Immobilienmakler von Real Estate Hellas kennen und finden Sie Ihren Ansprechpartner für Kauf und Miete in Athen und Griechenland."
+  },
+  "agents/18-russkih.html": {
+   "title": "Russkih – Immobilienmakler | Real Estate Hellas",
+   "description": "Profil von Russkih, Immobilienmakler bei Real Estate Hellas: Kontaktdaten, Anfrageformular und aktuelle Objekte in Athen und ganz Griechenland."
+  },
+  "sale.html": {
+   "title": "Immobilien zum Verkauf in Griechenland | Real Estate Hellas",
+   "description": "Immobilien zum Verkauf in Athen und ganz Griechenland: Wohnungen, Häuser und Gewerbeobjekte mit Preis, Größe und Ausstattung im Überblick."
+  },
+  "rents.html": {
+   "title": "Immobilien zur Miete in Griechenland | Real Estate Hellas",
+   "description": "Immobilien zur Miete in Athen und ganz Griechenland: Wohnungen, Häuser und Gewerbeflächen mit Preis, Größe und Ausstattung im Überblick."
+  },
+  "rents/47-store-athens.html": {
+   "title": "Ladenlokal zur Miete in Athen | Real Estate Hellas",
+   "description": "Ladenlokal zur Miete in Athen mit Erdgeschoss und Halbgeschoss für gewerbliche Nutzung. Details, Grundriss, Karte und Kontakt zum Makler."
+  },
+  "sale/map-list.html": {
+   "title": "Immobilien zum Verkauf auf der Karte | Real Estate Hellas",
+   "description": "Immobilien zum Verkauf in Griechenland auf der Karte: Filtern Sie nach Lage, Kategorie, Zimmerzahl, Preis und Größe und finden Sie passende Objekte."
+  },
+  "rents/half-map-list.html": {
+   "title": "Immobilien zur Miete auf der Karte | Real Estate Hellas",
+   "description": "Mietobjekte in Griechenland auf der Karte: Filtern Sie nach Lage, Kategorie, Zimmerzahl, Preis und Größe und finden Sie passende Immobilien."
+  },
+  "home/home-search-by-map.html": {
+   "title": "Immobiliensuche per Karte | Real Estate Hellas",
+   "description": "Suchen Sie Immobilien in Athen und Griechenland direkt auf der Karte und verfeinern Sie die Suche nach Lage, Preis, Größe und Ausstattung."
+  },
+  "blog/steuern-und-kosten-beim-immobilienkauf-in-griechenland.html": {
+   "title": "Steuern und Kosten beim Immobilienkauf in Griechenland | Real Estate Hellas",
+   "description": "Alle Steuern und Kosten beim Kauf und Verkauf einer Immobilie in Griechenland: Grunderwerbsteuer, Notar, Grundbuch, Maklerprovision und ENFIA im Überblick."
+  }
+ },
+ "fr": {
+  "contact.html": {
+   "title": "Contact | Real Estate Hellas",
+   "description": "Contactez Real Estate Hellas à Athènes pour acheter, vendre ou louer un bien en Grèce : laissez un message, nous répondons rapidement."
+  },
+  "agents.html": {
+   "title": "Nos agents immobiliers | Real Estate Hellas",
+   "description": "Découvrez les agents de Real Estate Hellas, spécialistes de la vente et de la location de biens à Athènes et dans toute la Grèce."
+  },
+  "agents/18-russkih.html": {
+   "title": "Russkih, agent immobilier | Real Estate Hellas",
+   "description": "Profil de Russkih, agent immobilier à Athènes : biens à vendre et à louer, coordonnées et contact pour organiser une visite."
+  },
+  "sale.html": {
+   "title": "Biens à vendre en Grèce | Real Estate Hellas",
+   "description": "Parcourez les appartements, maisons et locaux commerciaux à vendre à Athènes et en Grèce, avec filtres par prix, surface et emplacement."
+  },
+  "rents.html": {
+   "title": "Biens à louer en Grèce | Real Estate Hellas",
+   "description": "Consultez les annonces de location à Athènes et en Grèce : appartements, maisons et locaux commerciaux, avec filtres de recherche détaillés."
+  },
+  "rents/47-store-athens.html": {
+   "title": "Local commercial à louer à Athènes | Real Estate Hellas",
+   "description": "Local commercial à louer à Athènes, rez-de-chaussée et semi-sous-sol à usage professionnel : plan, équipements et contact de l'agent."
+  },
+  "sale/map-list.html": {
+   "title": "Biens à vendre sur la carte | Real Estate Hellas",
+   "description": "Affichez les biens à vendre en Grèce sur une carte interactive et la liste associée, puis affinez par emplacement, prix et surface."
+  },
+  "rents/half-map-list.html": {
+   "title": "Biens à louer sur la carte | Real Estate Hellas",
+   "description": "Explorez les biens à louer en Grèce sur une carte interactive, avec la liste des annonces et des filtres de prix, taille et catégorie."
+  },
+  "home/home-search-by-map.html": {
+   "title": "Recherche de biens sur carte | Real Estate Hellas",
+   "description": "Recherchez un bien immobilier en Grèce directement sur la carte : choisissez le quartier, le type de bien, le budget et la surface."
+  },
+  "blog/taxes-et-frais-achat-vente-immobilier-grece.html": {
+   "title": "Taxes et frais : achat et vente immobilière en Grèce",
+   "description": "Taxe de mutation de 3 %, TVA de 24 %, frais de notaire, de cadastre et d'agence : tous les coûts à connaître pour acheter ou vendre en Grèce."
+  }
+ },
+ "ja": {
+  "contact.html": {
+   "title": "お問い合わせ | Real Estate Hellas",
+   "description": "アテネの不動産プラットフォーム Real Estate Hellas のお問い合わせページです。物件の内覧やご相談はこちらからどうぞ。"
+  },
+  "agents.html": {
+   "title": "エージェント一覧 | Real Estate Hellas",
+   "description": "Real Estate Hellas の不動産エージェント一覧です。アテネ・ギリシャの物件売買や賃貸をサポートする担当者をご紹介します。"
+  },
+  "agents/18-russkih.html": {
+   "title": "Russkih 不動産エージェント | Real Estate Hellas",
+   "description": "アテネの不動産エージェント Russkih のプロフィールです。担当物件の確認や、内覧・ご相談のご連絡もこちらから。"
+  },
+  "sale.html": {
+   "title": "ギリシャの販売物件 | Real Estate Hellas",
+   "description": "アテネを中心にギリシャ各地の販売物件を掲載しています。住まいや投資用の不動産探しにぜひご活用ください。"
+  },
+  "rents.html": {
+   "title": "ギリシャの賃貸物件 | Real Estate Hellas",
+   "description": "アテネを中心にギリシャ各地の賃貸物件を掲載しています。住居から店舗まで、ご希望の条件に合う物件をお探しいただけます。"
+  },
+  "rents/47-store-athens.html": {
+   "title": "アテネの賃貸店舗 | Real Estate Hellas",
+   "description": "アテネの賃貸店舗の物件詳細です。1階と半地下は業務用で、設備、間取り図、地図、ローン計算機も確認できます。"
+  },
+  "sale/map-list.html": {
+   "title": "地図で見る販売物件 | Real Estate Hellas",
+   "description": "ギリシャの販売物件を地図上で確認できます。エリアや価格、面積などの条件で絞り込んで、気になる物件を探せます。"
+  },
+  "rents/half-map-list.html": {
+   "title": "地図で見る賃貸物件 | Real Estate Hellas",
+   "description": "ギリシャの賃貸物件を地図とリストで一覧できます。エリアや価格などの条件で絞り込んで、気になる物件を探せます。"
+  },
+  "home/home-search-by-map.html": {
+   "title": "地図で物件検索 | Real Estate Hellas",
+   "description": "地図からギリシャの不動産を探せる検索ページです。エリア、価格、部屋数などの条件で理想の物件を絞り込めます。"
+  },
+  "blog/girisha-fudosan-baibai-zeikin-hiyou.html": {
+   "title": "ギリシャの不動産売買にかかる税金と費用",
+   "description": "ギリシャで不動産を売買する際の税金と費用を解説します。譲渡税、公証人費用、登記費用、仲介手数料、ENFIAなどを紹介。"
+  }
+ },
+ "zh": {
+  "contact.html": {
+   "title": "联系我们 | Real Estate Hellas",
+   "description": "联系 Real Estate Hellas 雅典房产平台：咨询希腊房产买卖与租赁，预约看房，或留言获取专业经纪人的帮助。"
+  },
+  "agents.html": {
+   "title": "我们的经纪人 | Real Estate Hellas",
+   "description": "认识 Real Estate Hellas 的专业房产经纪人团队，了解他们的联系方式，获得雅典及希腊各地房产买卖与租赁服务。"
+  },
+  "agents/18-russkih.html": {
+   "title": "Russkih：房产经纪人 | Real Estate Hellas",
+   "description": "Russkih 是 Real Estate Hellas 的房产经纪人，负责雅典房源买卖与租赁，欢迎咨询看房、报价及购房流程。"
+  },
+  "sale.html": {
+   "title": "希腊房产出售 | Real Estate Hellas",
+   "description": "浏览希腊及雅典在售房产，按地段、价格和面积筛选公寓与商铺，联系 Real Estate Hellas 预约看房。"
+  },
+  "rents.html": {
+   "title": "希腊房产出租 | Real Estate Hellas",
+   "description": "查看希腊及雅典的出租房源，包括公寓与商铺，按条件筛选，联系 Real Estate Hellas 安排看房与租赁。"
+  },
+  "rents/47-store-athens.html": {
+   "title": "雅典商铺出租 | Real Estate Hellas",
+   "description": "雅典商铺出租：底层及半地下室，仅限商业用途，页面附设施说明、平面图与贷款月供计算器，可联系经纪人预约看房。"
+  },
+  "sale/map-list.html": {
+   "title": "地图查看在售房产 | Real Estate Hellas",
+   "description": "在地图上浏览希腊及雅典在售房产，按位置、价格、面积、卧室和浴室数量筛选，直观对比地段，快速找到理想房源。"
+  },
+  "rents/half-map-list.html": {
+   "title": "地图查看出租房产 | Real Estate Hellas",
+   "description": "在地图上查看希腊及雅典的出租房源，按位置、价格、面积和户型筛选，直观对比地段，轻松找到合适的租赁房产。"
+  },
+  "home/home-search-by-map.html": {
+   "title": "按地图搜索房产 | Real Estate Hellas",
+   "description": "通过地图搜索希腊和雅典房产，按状态、位置、类别、价格与面积筛选，直观了解各区域房源分布，找到适合您的住所。"
+  },
+  "blog/xila-fangchan-maimai-shuifei.html": {
+   "title": "希腊房产买卖税费全解析 | Real Estate Hellas",
+   "description": "详解在希腊买卖房产的各项税费与成本：房产转让税3%、公证费、土地登记费、中介费，以及卖方应承担的费用。"
+  }
+ }
+}
