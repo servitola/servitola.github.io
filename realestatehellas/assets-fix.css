@@ -81,3 +81,13 @@ html[lang^=el] h3,html[lang^=el] h2.sppb-addon-title{font-family:'Muli',Arial,sa
 .spproperty-search-basic .col.pstatus-wrapper{margin-bottom:12px!important}
 .spproperty-search-basic .col>div{margin-top:0!important}
 .spproperty-search-basic .col.cat-wrap{padding-top:0!important;padding-bottom:0!important}
+
+.sp-property-simple-search .cat-wrap>div{position:relative}
+.sp-property-simple-search .side-icon{position:absolute!important;left:16px!important;top:50%!important;transform:translateY(-50%);z-index:2;color:#2c6e6a!important;font-size:15px;line-height:1;pointer-events:none;margin:0!important}
+.sp-property-simple-search .sp-select-result{padding-left:44px!important}
+.sp-property-simple-search .cat-wrap:not(:last-child)::after{display:none!important}
+.sp-property-simple-search .col{border:0!important}
+.sp-property-simple-search .side-icon{display:block!important}
+@media(max-width:767px){.sp-property-simple-search .spproperty-search-basic{margin:0}.sp-property-simple-search .spproperty-search-basic>.col{padding:0 0 12px!important;flex:0 0 100%;max-width:100%}}
+@media(max-width:767px){.sp-property-simple-search .spproperty-search-basic>.col{padding:0!important}.sp-property-simple-search .cat-wrap>div,.sp-property-simple-search div.sp-select{width:100%!important;max-width:none!important;padding:0!important;margin:0!important}.sp-property-simple-search .side-icon{left:20px!important}}
+@media(max-width:767px){.sp-property-simple-search .property-search-button{padding:0 8px}.sp-property-simple-search .property-search-button button{width:100%!important;margin:0}}
