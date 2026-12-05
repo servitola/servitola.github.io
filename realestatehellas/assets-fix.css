@@ -91,3 +91,4 @@ html[lang^=el] h3,html[lang^=el] h2.sppb-addon-title{font-family:'Muli',Arial,sa
 @media(max-width:767px){.sp-property-simple-search .spproperty-search-basic{margin:0}.sp-property-simple-search .spproperty-search-basic>.col{padding:0 0 12px!important;flex:0 0 100%;max-width:100%}}
 @media(max-width:767px){.sp-property-simple-search .spproperty-search-basic>.col{padding:0!important}.sp-property-simple-search .cat-wrap>div,.sp-property-simple-search div.sp-select{width:100%!important;max-width:none!important;padding:0!important;margin:0!important}.sp-property-simple-search .side-icon{left:20px!important}}
 @media(max-width:767px){.sp-property-simple-search .property-search-button{padding:0 8px}.sp-property-simple-search .property-search-button button{width:100%!important;margin:0}}
+.property-favourite,.property-fav-form{display:none!important}
