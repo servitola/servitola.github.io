@@ -32,3 +32,8 @@
 .article-details .sppb-addon-single-image-container{text-align:left}
 .article-details .sppb-section{padding-left:0!important;padding-right:0!important}
 html[lang^=el] h3,html[lang^=el] h2.sppb-addon-title{font-family:'Muli',Arial,sans-serif}
+
+.sp-properties-wrapper{position:relative;cursor:pointer}
+.sp-properties-wrapper .property-title a::after{content:"";position:absolute;inset:0;z-index:2}
+.sp-properties-wrapper .owl-dots,.sp-properties-wrapper .owl-nav,.sp-properties-wrapper .property-favourite{position:absolute;z-index:3}
+.sp-properties-wrapper .property-favourite{top:10px;right:10px}

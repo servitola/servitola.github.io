@@ -41,3 +41,10 @@ d.addEventListener('pointerout',function(){clearTimeout(tm)});
 d.addEventListener('focusin',pf);
 d.addEventListener('touchstart',pf,{passive:true});
 })(document,window);
+
+document.addEventListener('click', function (e) {
+  var card = e.target.closest('.sp-properties-wrapper');
+  if (!card || e.target.closest('a, button, .owl-dots, .owl-nav, .property-favourite')) return;
+  var link = card.querySelector('.property-title a');
+  if (link) location.href = link.href;
+});
