@@ -14,8 +14,21 @@
 .mod-languages ul.lang-inline{display:flex;gap:6px}
 .mod-languages ul.lang-inline li{margin:0;line-height:0;background:none!important}
 .mod-languages ul.lang-inline li a{display:block;padding:3px!important;border-radius:4px}
-.mod-languages ul.lang-inline li.lang-active a{outline:2px solid #007b76;outline-offset:1px}
+.mod-languages ul.lang-inline li:not(.lang-active) a{opacity:.6;transition:opacity .2s}
+.mod-languages ul.lang-inline li:not(.lang-active) a:hover{opacity:1}
 
 .sp-page-title{padding-top:40px}
 .sp-page-title .sp-page-title-heading{margin-top:0}
 .sp-no-item-found p{background:#fff;border:1px solid #dfe3ea;color:#444;border-radius:4px}
+
+.article-details .sppb-addon-single-image img{width:100%!important;max-width:100%;height:auto}
+.article-details .sppb-addon-single-image-container{max-width:100%}
+.article-details .sppb-column-addons{max-width:100%}
+.pagenavigation{margin-top:24px}
+.pagenavigation .btn{background:none;border:0;padding:0;color:#007b76;font-weight:600;text-align:left;white-space:normal}
+.pagenavigation .btn:hover{text-decoration:underline}
+.article-details [id^="column-id-"]{padding-left:0!important;padding-right:0!important}
+.article-details .sppb-nested-row,.article-details .sppb-section>.sppb-container-inner{margin-left:0;margin-right:0;padding-left:0;padding-right:0}
+.article-details .sppb-addon-single-image-container{text-align:left}
+.article-details .sppb-section{padding-left:0!important;padding-right:0!important}
+html[lang^=el] h3,html[lang^=el] h2.sppb-addon-title{font-family:'Muli',Arial,sans-serif}

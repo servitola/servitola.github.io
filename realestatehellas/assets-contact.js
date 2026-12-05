@@ -12,7 +12,7 @@
   var t = MSG[lang] || MSG.en;
   document.addEventListener('submit', function (e) {
     var form = e.target;
-    if (!form.classList || !(form.classList.contains('sppb-ajaxt-contact-form') || form.classList.contains('spproperty-agent-form'))) return;
+    if (!form.classList || !(form.classList.contains('sppb-ajaxt-contact-form') || form.classList.contains('spproperty-agent-form') || form.classList.contains('sppb-addon-form-builder-form'))) return;
     e.preventDefault();
     e.stopImmediatePropagation();
     var status = form.parentNode.querySelector('.sppb-ajax-contact-status, .spproperty-cont-status');
@@ -25,6 +25,8 @@
     };
     var data = { _subject: 'realestatehellas.com: ' + (form.elements.subject ? form.elements.subject.value : ''), page: location.href };
     ['name', 'email', 'phone', 'subject', 'message'].forEach(function (n) { if (form.elements[n]) data[n] = form.elements[n].value; });
+    var nl = form.querySelector('input[type=email]');
+    if (nl && !data.email) { data.email = nl.value; data._subject = 'realestatehellas.com: newsletter signup'; }
     show(t[0], true);
     btn.disabled = true;
     fetch('https://formsubmit.co/ajax/' + TO, {

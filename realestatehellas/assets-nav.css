@@ -1,0 +1,19 @@
+@media (prefers-reduced-motion:no-preference){
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.22s}
+#sp-header{view-transition-name:hdr}
+::view-transition-old(hdr){display:none}
+::view-transition-new(hdr),::view-transition-group(hdr){animation:none}
+html.nav-vt body{animation:none}
+.nav-top{transition:opacity .25s,visibility .25s,transform .25s}
+}
+.nav-top{position:fixed;z-index:90;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));width:44px;height:44px;border:0;border-radius:50%;background:#303030;color:#fff;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.2);opacity:0;visibility:hidden;transform:translateY(8px)}
+.nav-top::before{content:"";position:absolute;left:50%;top:50%;width:11px;height:11px;margin:-3px 0 0 -6px;border:solid #fff;border-width:2px 0 0 2px;transform:rotate(45deg)}
+.nav-top.on{opacity:1;visibility:visible;transform:none}
+.nav-top:hover{background:#007b76}
+.nav-top:focus-visible,.sp-megamenu-parent a:focus-visible{outline:2px solid #007b76;outline-offset:2px}
+.sp-megamenu-parent .sp-has-child:focus-within>.sp-dropdown{display:block}
+.nav-back{display:inline-block;margin-bottom:12px;font-size:14px;color:#555;text-decoration:none}
+.nav-back:hover{color:#007b76}
+.nav-prog{position:absolute;left:0;right:0;bottom:0;height:3px;background:#edb94c;transform:scaleX(0);transform-origin:left;pointer-events:none;will-change:transform}
+@media print{.nav-top,.nav-prog{display:none}}
