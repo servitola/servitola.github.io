@@ -15,3 +15,7 @@
 .mod-languages ul.lang-inline li{margin:0;line-height:0;background:none!important}
 .mod-languages ul.lang-inline li a{display:block;padding:3px!important;border-radius:4px}
 .mod-languages ul.lang-inline li.lang-active a{outline:2px solid #007b76;outline-offset:1px}
+
+.sp-page-title{padding-top:40px}
+.sp-page-title .sp-page-title-heading{margin-top:0}
+.sp-no-item-found p{background:#fff;border:1px solid #dfe3ea;color:#444;border-radius:4px}
