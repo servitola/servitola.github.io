@@ -37,3 +37,46 @@ html[lang^=el] h3,html[lang^=el] h2.sppb-addon-title{font-family:'Muli',Arial,sa
 .sp-properties-wrapper .property-title a::after{content:"";position:absolute;inset:0;z-index:2}
 .sp-properties-wrapper .owl-dots,.sp-properties-wrapper .owl-nav,.sp-properties-wrapper .property-favourite{position:absolute;z-index:3}
 .sp-properties-wrapper .property-favourite{top:10px;right:10px}
+
+#sp-header #offcanvas-toggler{flex:none;align-self:center;width:44px;height:44px!important;line-height:1!important;margin:0!important;align-items:center;justify-content:center;border-radius:12px;background:#eef4f3;transition:background .2s}
+#offcanvas-toggler:hover,#offcanvas-toggler:active{background:#dcebe8}
+#offcanvas-toggler .burger-icon{width:20px;height:14px;display:flex;flex-direction:column;justify-content:space-between}
+#offcanvas-toggler .burger-icon span{display:block;height:2px;width:100%;margin:0;border-radius:2px;background:#2c6e6a}
+#offcanvas-toggler .burger-icon span:nth-child(2){width:70%;align-self:flex-end}
+.offcanvas-menu .menu>li>a,.offcanvas-menu .sp-megamenu-parent>li>a,.offcanvas-inner ul.menu>li>a{display:block;padding:14px 0;font-size:18px;border-bottom:1px solid #e8eeee}
+.offcanvas-menu .menu>li.active>a,.offcanvas-inner ul.menu>li.active>a{color:#2c6e6a;font-weight:700}
+
+@media(max-width:991px){#sp-menu{flex:1 1 0!important;max-width:none!important;width:auto!important}#sp-menu .sp-megamenu-wrapper{margin-left:auto}#sp-menu-right{display:none!important}}
+
+.spproperty-search-basic .input-area-title{display:none}
+.spproperty-search-basic .sp-select{position:relative}
+.spproperty-search-basic .sp-select-result{display:flex;align-items:center;justify-content:space-between;gap:10px;height:50px;padding:0 16px;background:#fff!important;border:1px solid #cfd9d8;border-radius:10px;color:#303030;cursor:pointer;transition:border-color .2s,box-shadow .2s}
+.spproperty-search-basic .sp-select-result:hover,.spproperty-search-basic .sp-select.open .sp-select-result{border-color:#2c6e6a;box-shadow:0 0 0 3px rgba(44,110,106,.12)}
+.spproperty-search-basic .sp-select-result .sp-select-text{color:#303030!important;font-weight:600;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.spproperty-search-basic .sp-select-result i{color:#2c6e6a;font-size:12px}
+.spproperty-search-basic .sp-select-dropdown{border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.14);overflow:hidden}
+.spproperty-search-basic .sp-select-dropdown li{padding:12px 16px;color:#303030}
+.spproperty-search-basic .sp-select-dropdown li.active,.spproperty-search-basic .sp-select-dropdown li:hover{background:#eef4f3;color:#2c6e6a}
+.spproperty-search-basic .cat-wrap,.spproperty-search-basic .property-advance-search,.spproperty-search-basic .property-search-button-wrap{margin-bottom:12px}
+.spproperty-search-basic .advance-search-btn{display:inline-flex;align-items:center;gap:8px;height:50px;padding:0 4px;color:#2c6e6a;font-weight:600}
+.spproperty-search-basic .advance-search-btn i{color:#2c6e6a}
+.spproperty-search-basic .property-search-button button{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:50px;border-radius:10px;background:#2c6e6a;border:0;color:#fff;font-weight:700;font-size:16px;transition:background .2s,transform .1s}
+.spproperty-search-basic .property-search-button button:hover{background:#245a57}
+.spproperty-search-basic .property-search-button button:active{transform:scale(.98)}
+.spproperty-search-basic .property-search-button button i{color:#fff}
+@media(max-width:767px){.spproperty-search-basic .col{flex:0 0 100%;max-width:100%}}
+
+.spproperty-search-basic .pstatus,.spproperty-search-basic .pstatus-wrapper,.spproperty-search-basic .cat-wrap>div{background:none!important;padding:0!important;margin:0!important;border:0!important;height:auto!important}
+.spproperty-search-basic .sp-select-result{padding:0 16px!important;height:50px!important;line-height:normal!important;border:1px solid #cfd9d8!important;border-radius:10px!important}
+.spproperty-search-basic .sp-select-result .sp-select-text{padding:0!important;line-height:normal!important}
+.spproperty-search-basic .sp-select-result i{position:static!important;margin:0!important}
+.spproperty-search-basic .advance-search-btn .btn-text{color:#2c6e6a!important}
+.spproperty-search-basic .property-search-button button,.spproperty-search-basic .property-search-button .sppb-btn{background:#2c6e6a!important;color:#fff!important;border:0!important;border-radius:10px!important;height:50px!important;padding:0 20px!important;width:100%!important;white-space:nowrap}
+.spproperty-search-basic .property-search-button button:hover{background:#245a57!important}
+.spproperty-search-basic div.sp-select,.spproperty-search-basic select.sp-select{background:none!important;border:0!important;padding:0!important;height:auto!important}
+.spproperty-search-basic .sp-select-result i{color:#2c6e6a!important}
+.spproperty-search-basic .property-search-button button{white-space:nowrap!important;padding:0 14px!important}
+.spproperty-search-basic .col.pstatus-wrapper{padding:0 calc(var(--bs-gutter-x,1.5rem)/2)!important}
+.spproperty-search-basic{align-items:center}
+.spproperty-search-basic .col.pstatus-wrapper{margin-bottom:12px!important}
+.spproperty-search-basic .col>div{margin-top:0!important}
