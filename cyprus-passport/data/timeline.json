@@ -1,8 +1,8 @@
 {
  "meta": {
   "source": "t.me/cyfasttrack",
-  "as_of": "2026-12-05",
-  "messages": 17239,
+  "as_of": "2026-12-07",
+  "messages": 17245,
   "records": 254,
   "by_confidence": {
    "high": 88,
@@ -252,8 +252,8 @@
     "now_days": 349,
     "now_n": 28,
     "window_days": 90,
-    "then_days": 240,
-    "then_n": 8,
+    "then_days": 237,
+    "then_n": 7,
     "then_back_months": 6
    }
   }
