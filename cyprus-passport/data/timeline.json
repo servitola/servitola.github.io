@@ -1,8 +1,8 @@
 {
  "meta": {
   "source": "t.me/cyfasttrack",
-  "as_of": "2026-12-07",
-  "messages": 17302,
+  "as_of": "2026-12-08",
+  "messages": 17418,
   "records": 254,
   "by_confidence": {
    "high": 88,
@@ -242,15 +242,15 @@
   "headline": {
    "days_to_interview": {
     "now_days": 338,
-    "now_n": 34,
+    "now_n": 35,
     "window_days": 90,
-    "then_days": 153,
-    "then_n": 9,
+    "then_days": 156,
+    "then_n": 10,
     "then_back_months": 9
    },
    "days_to_approval": {
-    "now_days": 349,
-    "now_n": 28,
+    "now_days": 351,
+    "now_n": 27,
     "window_days": 90,
     "then_days": 237,
     "then_n": 7,
