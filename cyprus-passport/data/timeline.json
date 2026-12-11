@@ -1,22 +1,22 @@
 {
  "meta": {
   "source": "t.me/cyfasttrack",
-  "as_of": "2026-12-09",
-  "messages": 17602,
-  "records": 254,
+  "as_of": "2026-12-10",
+  "messages": 17751,
+  "records": 259,
   "by_confidence": {
-   "high": 88,
+   "high": 89,
    "medium": 26,
-   "low": 140
+   "low": 144
   },
   "method": "dates extracted from self-reported chat messages by an LLM pass over regex-selected candidates, deduplicated per author; names are first names only"
  },
  "stats": {
   "days_to_interview": {
-   "n": 97,
+   "n": 98,
    "median": 282,
    "q1_q3": [
-    234,
+    235,
     334
    ]
   },
@@ -71,7 +71,7 @@
     },
     {
      "month": "2026-01",
-     "n": 7,
+     "n": 8,
      "median": 324
     }
    ],
@@ -187,7 +187,7 @@
     },
     {
      "month": "2026-12",
-     "n": 8,
+     "n": 9,
      "median": 326
     }
    ],
@@ -242,15 +242,15 @@
   "headline": {
    "days_to_interview": {
     "now_days": 338,
-    "now_n": 35,
+    "now_n": 37,
     "window_days": 90,
     "then_days": 156,
     "then_n": 10,
     "then_back_months": 9
    },
    "days_to_approval": {
-    "now_days": 351,
-    "now_n": 27,
+    "now_days": 362,
+    "now_n": 22,
     "window_days": 90,
     "then_days": 237,
     "then_n": 7,
@@ -4806,7 +4806,8 @@
    "confidence": "high",
    "flags": [],
    "reported": [
-    "2026-11-19"
+    "2026-11-19",
+    "2026-12-10"
    ],
    "counted": [
     "days_to_interview"
@@ -5045,6 +5046,31 @@
     "days_to_interview"
    ],
    "id": "pb0b8ab"
+  },
+  {
+   "who": "self",
+   "track": "fast",
+   "district": null,
+   "submitted": "2026-01-30",
+   "invited": null,
+   "interview": "2026-12-10",
+   "approved": null,
+   "letter_received": null,
+   "certificate": null,
+   "passport": null,
+   "approx": [],
+   "days_to_interview": 314,
+   "days_to_approval": null,
+   "waiting_as_of": null,
+   "confidence": "high",
+   "flags": [],
+   "reported": [
+    "2026-12-10"
+   ],
+   "counted": [
+    "days_to_interview"
+   ],
+   "id": "p48a7d3"
   },
   {
    "who": "self",
@@ -5797,6 +5823,55 @@
   },
   {
    "who": "self",
+   "track": "unknown",
+   "district": null,
+   "submitted": "2026-11-09",
+   "invited": null,
+   "interview": null,
+   "approved": "2026-08-20",
+   "letter_received": null,
+   "certificate": null,
+   "passport": null,
+   "approx": [],
+   "days_to_interview": null,
+   "days_to_approval": null,
+   "waiting_as_of": null,
+   "confidence": "low",
+   "flags": [
+    "order:submitted>approved"
+   ],
+   "reported": [
+    "2026-09-07",
+    "2026-12-10"
+   ],
+   "counted": [],
+   "id": "p0069ab"
+  },
+  {
+   "who": "self",
+   "track": "unknown",
+   "district": null,
+   "submitted": "2026-11-09",
+   "invited": null,
+   "interview": null,
+   "approved": null,
+   "letter_received": null,
+   "certificate": null,
+   "passport": null,
+   "approx": [],
+   "days_to_interview": null,
+   "days_to_approval": null,
+   "waiting_as_of": "2026-12-10",
+   "confidence": "low",
+   "flags": [],
+   "reported": [
+    "2026-12-10"
+   ],
+   "counted": [],
+   "id": "p9186cb"
+  },
+  {
+   "who": "self",
    "track": "fast",
    "district": "Limassol",
    "submitted": "2026-11-16",
@@ -5817,6 +5892,29 @@
    ],
    "counted": [],
    "id": "peee873"
+  },
+  {
+   "who": "self",
+   "track": "unknown",
+   "district": null,
+   "submitted": "2026-11-27",
+   "invited": null,
+   "interview": null,
+   "approved": null,
+   "letter_received": null,
+   "certificate": null,
+   "passport": null,
+   "approx": [],
+   "days_to_interview": null,
+   "days_to_approval": null,
+   "waiting_as_of": "2026-12-10",
+   "confidence": "low",
+   "flags": [],
+   "reported": [
+    "2026-12-10"
+   ],
+   "counted": [],
+   "id": "p36305b"
   },
   {
    "who": "other",
@@ -5840,6 +5938,52 @@
    ],
    "counted": [],
    "id": "pa7d1ad"
+  },
+  {
+   "who": "self",
+   "track": "unknown",
+   "district": null,
+   "submitted": "2026-12-04",
+   "invited": null,
+   "interview": null,
+   "approved": null,
+   "letter_received": null,
+   "certificate": null,
+   "passport": null,
+   "approx": [],
+   "days_to_interview": null,
+   "days_to_approval": null,
+   "waiting_as_of": "2026-12-10",
+   "confidence": "low",
+   "flags": [],
+   "reported": [
+    "2026-12-10"
+   ],
+   "counted": [],
+   "id": "p6e5a87"
+  },
+  {
+   "who": "self",
+   "track": "fast",
+   "district": "Limassol",
+   "submitted": "2026-12-10",
+   "invited": null,
+   "interview": null,
+   "approved": null,
+   "letter_received": null,
+   "certificate": null,
+   "passport": null,
+   "approx": [],
+   "days_to_interview": null,
+   "days_to_approval": null,
+   "waiting_as_of": "2026-12-10",
+   "confidence": "low",
+   "flags": [],
+   "reported": [
+    "2026-12-10"
+   ],
+   "counted": [],
+   "id": "p51bbe4"
   },
   {
    "who": "other",
@@ -5911,29 +6055,6 @@
    ],
    "counted": [],
    "id": "p0b7340"
-  },
-  {
-   "who": "self",
-   "track": "unknown",
-   "district": null,
-   "submitted": null,
-   "invited": null,
-   "interview": null,
-   "approved": "2026-08-20",
-   "letter_received": null,
-   "certificate": null,
-   "passport": null,
-   "approx": [],
-   "days_to_interview": null,
-   "days_to_approval": null,
-   "waiting_as_of": null,
-   "confidence": "low",
-   "flags": [],
-   "reported": [
-    "2026-09-07"
-   ],
-   "counted": [],
-   "id": "p134fc8"
   },
   {
    "who": "other",
