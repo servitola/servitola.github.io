@@ -1,8 +1,8 @@
 {
  "meta": {
   "source": "t.me/cyfasttrack",
-  "as_of": "2026-12-13",
-  "messages": 17841,
+  "as_of": "2026-12-15",
+  "messages": 17932,
   "records": 259,
   "by_confidence": {
    "high": 89,
@@ -241,19 +241,19 @@
   },
   "headline": {
    "days_to_interview": {
-    "now_days": 337,
-    "now_n": 39,
+    "now_days": 336,
+    "now_n": 40,
     "window_days": 90,
-    "then_days": 156,
+    "then_days": 161,
     "then_n": 10,
     "then_back_months": 9
    },
    "days_to_approval": {
-    "now_days": 362,
-    "now_n": 22,
+    "now_days": 364,
+    "now_n": 21,
     "window_days": 90,
-    "then_days": 240,
-    "then_n": 6,
+    "then_days": 242,
+    "then_n": 5,
     "then_back_months": 6
    }
   }
@@ -5001,7 +5001,7 @@
    "who": "self",
    "track": "fast",
    "district": null,
-   "submitted": "2026-01-22",
+   "submitted": "2026-01-21",
    "invited": null,
    "interview": "2026-12-14",
    "approved": null,
@@ -5009,18 +5009,19 @@
    "certificate": null,
    "passport": null,
    "approx": [],
-   "days_to_interview": 326,
+   "days_to_interview": 327,
    "days_to_approval": null,
    "waiting_as_of": null,
    "confidence": "high",
    "flags": [],
    "reported": [
-    "2026-11-23"
+    "2026-11-23",
+    "2026-12-14"
    ],
    "counted": [
     "days_to_interview"
    ],
-   "id": "p8fce55"
+   "id": "pc66c23"
   },
   {
    "who": "self",
@@ -5379,11 +5380,12 @@
    "approx": [],
    "days_to_interview": null,
    "days_to_approval": null,
-   "waiting_as_of": "2026-05-22",
+   "waiting_as_of": "2026-12-14",
    "confidence": "low",
    "flags": [],
    "reported": [
-    "2026-05-22"
+    "2026-05-22",
+    "2026-12-14"
    ],
    "counted": [],
    "id": "pc7a918"
