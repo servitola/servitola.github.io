@@ -2,12 +2,12 @@
  "meta": {
   "source": "t.me/cyfasttrack",
   "as_of": "2026-12-15",
-  "messages": 17932,
-  "records": 259,
+  "messages": 18062,
+  "records": 260,
   "by_confidence": {
    "high": 89,
    "medium": 26,
-   "low": 144
+   "low": 145
   },
   "method": "dates extracted from self-reported chat messages by an LLM pass over regex-selected candidates, deduplicated per author; names are first names only"
  },
@@ -1261,6 +1261,29 @@
     "days_to_approval"
    ],
    "id": "p42c8a3"
+  },
+  {
+   "who": "self",
+   "track": "fast",
+   "district": null,
+   "submitted": "2025-09-15",
+   "invited": null,
+   "interview": null,
+   "approved": null,
+   "letter_received": null,
+   "certificate": null,
+   "passport": null,
+   "approx": [],
+   "days_to_interview": null,
+   "days_to_approval": null,
+   "waiting_as_of": "2026-12-15",
+   "confidence": "low",
+   "flags": [],
+   "reported": [
+    "2026-12-15"
+   ],
+   "counted": [],
+   "id": "p4ab45a"
   },
   {
    "who": "other",
