@@ -2,12 +2,12 @@
  "meta": {
   "source": "t.me/cyfasttrack",
   "as_of": "2026-12-20",
-  "messages": 18283,
-  "records": 260,
+  "messages": 18309,
+  "records": 261,
   "by_confidence": {
    "high": 89,
    "medium": 26,
-   "low": 145
+   "low": 146
   },
   "method": "dates extracted from self-reported chat messages by an LLM pass over regex-selected candidates, deduplicated per author; names are first names only"
  },
@@ -1388,6 +1388,31 @@
     "days_to_approval"
    ],
    "id": "p9dd5e8"
+  },
+  {
+   "who": "self",
+   "track": "unknown",
+   "district": null,
+   "submitted": "2025-09-15",
+   "invited": null,
+   "interview": null,
+   "approved": null,
+   "letter_received": null,
+   "certificate": null,
+   "passport": null,
+   "approx": [
+    "submitted"
+   ],
+   "days_to_interview": null,
+   "days_to_approval": null,
+   "waiting_as_of": "2026-12-20",
+   "confidence": "low",
+   "flags": [],
+   "reported": [
+    "2026-12-20"
+   ],
+   "counted": [],
+   "id": "pc2c057"
   },
   {
    "who": "self",
@@ -2910,8 +2935,10 @@
    "approved": "2026-10-06",
    "letter_received": "2026-10-12",
    "certificate": "2026-10-26",
-   "passport": "2026-11-12",
-   "approx": [],
+   "passport": "2026-12-15",
+   "approx": [
+    "passport"
+   ],
    "days_to_interview": 313,
    "days_to_approval": 349,
    "waiting_as_of": null,
@@ -5089,7 +5116,8 @@
    "confidence": "high",
    "flags": [],
    "reported": [
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-20"
    ],
    "counted": [
     "days_to_interview"
